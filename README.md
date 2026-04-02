@@ -1,0 +1,1 @@
+This app displays a sales summary and allows filtering by category using Streamlit.
