@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-st.title("📊 Sales Summary Dashboard")
+st.title("Sales Summary Dashboard")
 st.subheader("Interactive view of product sales filtered by category")
 data = {
     "Product": ["Laptop", "Phone", "Tablet", "Headphones", "Monitor", "Keyboard"],
@@ -9,7 +9,7 @@ data = {
 }
 
 df = pd.DataFrame(data)
-st.sidebar.header("🔍 Filter Options")
+st.sidebar.header(" Filter Options")
 
 categories = df["Category"].unique()
 selected_category = st.sidebar.selectbox(
